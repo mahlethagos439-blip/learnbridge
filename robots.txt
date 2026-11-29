@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://learnbridge-p09.pages.dev/sitemap.xml
